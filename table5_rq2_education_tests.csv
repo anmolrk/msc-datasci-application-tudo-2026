@@ -1,0 +1,3 @@
+Subject,ANOVA F,ANOVA p,eta2,omega2,KW H,KW p,epsilon2,Significant
+Mathematics,6.223,0.0004,0.0373,0.0314,15.68,0.0013,0.0261,YES
+Language,14.241,0.0,0.0814,0.076,36.708,0.0,0.0695,YES
